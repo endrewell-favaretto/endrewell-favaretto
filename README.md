@@ -5,9 +5,9 @@ Gosto de **automatizar processos**: pegar tarefas manuais e repetitivas e transf
 Busco evoluir na área de **automação e back-end**.
 
 ### ⚙️ Projetos
-- 🧾 **Automação de Notas Fiscais** ✅: script em Python que extrai os dados das notas fiscais em PDF e lança tudo automaticamente em uma planilha Excel.
-- 📦 **Controle de Estoque de TI** ✅: sistema web com banco de dados para gerenciar os equipamentos e consumíveis do setor de TI.
-- 🍕 **Robô para Pizzaria** 🚧: automação para agilizar o atendimento e os pedidos de uma pizzaria *(em desenvolvimento)*.
+- 🧾 **Automação de Notas Fiscais** ✅
+- 📦 **Controle de Estoque de TI** ✅
+- 🍕 **Robô para Pizzaria** (em desenvolvimento*)
 
 ### 🛠️ Ferramentas
 <p align="center">
