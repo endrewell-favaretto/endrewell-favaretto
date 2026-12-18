@@ -1,6 +1,6 @@
 ## Olá! Eu sou o **Endrewell Vinicius Favaretto** 👋
 
-**Desenvolvimento FullStack**, estudante de **Ciência da Computação**.  
+**Desenvolvedor FullStack**, estudante de **Ciência da Computação**.  
 Gosto de **automatizar processos**: pegar tarefas manuais e repetitivas e transformar em scripts que trabalham sozinhos.
 Busco evoluir na área de **automação e back-end**.
 
