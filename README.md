@@ -7,7 +7,7 @@ Busco evoluir na área de **automação e back-end**.
 ### ⚙️ Projetos
 - 🧾 **Automação de Notas Fiscais** ✅
 - 📦 **Controle de Estoque de TI** ✅
-- 🍕 **Robô para Pizzaria** (em desenvolvimento*)
+- 🍕 **Robô para Pizzaria** (em desenvolvimento)
 
 ### 🛠️ Ferramentas
 <p align="center">
